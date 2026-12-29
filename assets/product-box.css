@@ -1,0 +1,20 @@
+/* List & Sync box on the WooCommerce product page */
+.lsy-box { font-size: 13px; }
+.lsy-box p { margin: 6px 0; }
+.lsy-box-muted { color: #646970; }
+.lsy-box-item + .lsy-box-item { border-top: 1px solid #dcdcde; margin-top: 10px; padding-top: 8px; }
+.lsy-box-title { font-weight: 600; margin: 2px 0 6px; }
+.lsy-box table { width: 100%; border-collapse: collapse; margin: 4px 0 6px; }
+.lsy-box th, .lsy-box td { text-align: left; padding: 3px 4px 3px 0; vertical-align: top; }
+.lsy-box th { font-weight: 600; color: #50575e; font-size: 12px; }
+.lsy-box-ok { color: #1a7f37; }
+.lsy-box-wait { color: #996800; }
+.lsy-box-bad { color: #b32d2e; }
+.lsy-box-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+.lsy-box-row input[type=number], .lsy-box-row input[type=text] { width: 80px; }
+.lsy-box-acts { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 4px; }
+.lsy-box-log { margin: 4px 0 0; padding: 0; list-style: none; max-height: 160px; overflow: auto; }
+.lsy-box-log li { margin: 0 0 4px; font-size: 12px; line-height: 1.35; }
+.lsy-box-log small { color: #8c8f94; display: block; }
+.lsy-box-sec { margin-top: 8px; }
+.lsy-box-sec > b { display: block; margin-bottom: 2px; }

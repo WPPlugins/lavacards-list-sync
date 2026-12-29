@@ -1,0 +1,61 @@
+.lsy{--lsy-bad:#ff8a65;--lsy-line:#2a2420;--lsy-panel:#14110f;--lsy-line2:#3a302a;--lsy-good:#7ee2a0;--lsy-good-line:#2f6b45;--lsy-muted:#b9b0a5;--lsy-bad-line:#7a3a2a;--lsy-gold:#FFD166;--lsy-gold-line:#6b5420;--lsy-text2:#d9d0c4;--lsy-input:#0D0C0B;--lsy-text:#F4EDE2;--lsy-accent:#FF5A1F;--lsy-line3:#1f1a17;--lsy-wait:#f2c46d;--lsy-dim:#8f867c;--lsy-warn-line:#7a5a2a}
+.lsy .la-card{margin-bottom:18px}
+.lsy h3 small,.lsy h3 .la-small{font-weight:400}
+.lsy-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.lsy-head h3{margin:0}
+.lsy-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.lsy-sm{padding:7px 12px;font-size:13px}
+.lsy-xs{padding:4px 9px;font-size:12px}
+.lsy-link{background:none;border:0;padding:0;color:var(--lsy-bad);font:inherit;cursor:pointer;text-decoration:underline}
+.lsy-shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.lsy-shop{border:1px solid var(--lsy-line);border-radius:12px;background:var(--lsy-panel);padding:12px 14px}
+.lsy-shop-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.lsy-pill{font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--lsy-line2)}
+.lsy-on{color:var(--lsy-good);border-color:var(--lsy-good-line)}
+.lsy-off{color:var(--lsy-muted)}
+.lsy-err{color:var(--lsy-bad);border-color:var(--lsy-bad-line)}
+.lsy-master{color:var(--lsy-gold);border-color:var(--lsy-gold-line)}
+.lsy-form{display:grid;gap:8px}
+.lsy-form label,.lsy-grid label{display:grid;gap:4px;font-size:13px;color:var(--lsy-text2)}
+.lsy input[type=text],.lsy input:not([type]),.lsy input[type=password],.lsy input[type=number],.lsy select,.lsy-q,.lsy-url{width:100%;box-sizing:border-box;background:var(--lsy-input);color:var(--lsy-text);border:1px solid var(--lsy-line2);border-radius:10px;padding:9px 11px;font:inherit;font-size:14px}
+.lsy-mastersel{margin-top:14px}
+.lsy-radios{display:flex;gap:18px;margin-top:6px;flex-wrap:wrap}
+.lsy-radios input,.lsy-chk input,.lsy-ltable input[type=checkbox]{accent-color:var(--lsy-accent);width:18px;height:18px;vertical-align:middle}
+.lsy-rule{border-top:1px solid var(--lsy-line);padding:12px 0}
+.lsy-rule:first-of-type{border-top:0;padding-top:0}
+.lsy-chk{display:flex;gap:8px;align-items:center;margin:8px 0;cursor:pointer}
+.lsy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.lsy-tablewrap{overflow-x:auto;margin-top:10px}
+.lsy-table{width:100%;border-collapse:collapse;font-size:14px}
+.lsy-table th{text-align:left;font-weight:600;color:var(--lsy-muted);border-bottom:1px solid var(--lsy-line);padding:8px 8px}
+.lsy-table td{border-bottom:1px solid var(--lsy-line3);padding:9px 8px;vertical-align:top}
+.lsy-row-acts{white-space:nowrap;text-align:right}
+.lsy-row-acts .lsy-link{margin-left:10px}
+.lsy-ok{color:var(--lsy-good)}
+.lsy-wait{color:var(--lsy-wait)}
+.lsy-bad{color:var(--lsy-bad)}
+.lsy-dim td{opacity:.55}
+.lsy-ltable select{max-width:420px}
+.lsy-q{max-width:320px}
+.lsy-msg{margin-left:6px}
+.lsy-log{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.lsy-log li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;padding:8px 10px;border:1px solid var(--lsy-line);border-radius:10px;background:var(--lsy-panel);font-size:14px}
+.lsy-log small{color:var(--lsy-dim);white-space:nowrap}
+.lsy-l-error{border-color:var(--lsy-bad-line)!important}
+.lsy-l-warn{border-color:var(--lsy-warn-line)!important}
+@media (max-width:640px){
+.lsy-log li{grid-template-columns:22px 1fr}.lsy-log small{grid-column:2}
+.lsy-table:not(.lsy-ltable) thead{display:none}
+.lsy-table:not(.lsy-ltable),.lsy-table:not(.lsy-ltable) tbody{display:block}
+.lsy-table:not(.lsy-ltable) tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;padding:12px 0;border-bottom:1px solid var(--lsy-line)}
+.lsy-table:not(.lsy-ltable) td{border:0;padding:0}
+.lsy-table:not(.lsy-ltable) td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--lsy-dim)}
+.lsy-c-title,.lsy-row-acts{grid-column:1/-1}
+.lsy-row-acts{white-space:normal;text-align:left;display:flex;gap:12px;align-items:center}
+.lsy-row-acts .lsy-link{margin-left:0}
+.lsy-ltable select{max-width:100%}
+}
+
+/* licence key row (app tab) */
+.lsy-lic-key { display: flex; gap: 8px; align-items: center; }
+.lsy-lic-key .lsy-url { flex: 1; min-width: 0; }
