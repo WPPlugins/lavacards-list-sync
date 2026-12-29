@@ -3,7 +3,7 @@
  * Plugin Name:       lava.cards List & Sync for Whatnot
  * Plugin URI:        https://lava.cards/whatnot-tools/whatnot-inventory-sync/
  * Description:       Keep your WooCommerce stock and your Whatnot Buy It Now listings in step. Link each product once, pick the shop that holds your real count, and every sale on either side comes off the other: sales in your store straight away, Whatnot sales within a minute.
- * Version:           0.6.1
+ * Version:           0.6.2
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LAVACARDS_LS_VERSION', '0.6.1' );
+define( 'LAVACARDS_LS_VERSION', '0.6.2' );
 define( 'LAVACARDS_LS_FILE', __FILE__ );
 
 // Shared engine (the same files run in the lava.cards app).
@@ -47,7 +47,7 @@ final class Lavacards_LS_Site {
 		add_action( self::RUN_NOW, array( __CLASS__, 'run_now' ) );
 		add_action( 'lavacards_ls_sale_queued', array( __CLASS__, 'run_soon' ) );
 		add_action( 'init', array( __CLASS__, 'ensure_cron' ), 20 );
-		add_action( 'init', array( 'Lavacards_LS', 'maybe_tick' ), 2 );
+		add_action( 'init', array( 'Lavacards_LS', 'maybe_tick' ), 20 );   // after WooCommerce registers orders and products (init 5 and 9)
 		add_action( 'admin_menu', array( 'Lavacards_LS_View', 'menu' ), 70 );
 		add_filter( 'plugin_action_links_' . plugin_basename( LAVACARDS_LS_FILE ), array( 'Lavacards_LS_View', 'action_links' ) );
 		add_action( 'before_woocommerce_init', array( __CLASS__, 'declare_hpos' ) );

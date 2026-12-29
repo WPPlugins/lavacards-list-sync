@@ -278,7 +278,7 @@
     $('lsy-admin').innerHTML = (B.host === 'site'
       ? '<div class="la-card lsy-admin"><h3>The minute check</h3><p class="la-small">WooCommerce runs the check every minute, but only while your site gets visits. Sales in this shop are always picked up straight away; for Whatnot sales on a quiet site, point a free cron service (for example cron-job.org, every 1 minute) or your host\'s cron at this URL:</p>'
       : '<div class="la-card lsy-admin"><h3>Admin: the minute check</h3><p class="la-small">One URL checks every member with linked products. WordPress\'s own scheduler only runs on visits, so point cron-job.org (every 1 minute) or SiteGround\'s Cron Jobs at it:</p>') +
-      '<input class="lsy-url" readonly value="' + esc(S.admin.tick) + '" onclick="this.select()"><p class="la-small">' + (S.admin.last ? 'Last run over all members: ' + esc(ago(S.admin.last)) + '.' : 'No run yet.') + (late ? ' <b>More than 5 minutes ago: set up the cron URL.</b>' : '') + '</p></div>';
+      '<input class="lsy-url" readonly value="' + esc(S.admin.tick) + '" onclick="this.select()"><p class="la-small">' + (S.admin.last ? 'Last check: ' + esc(ago(S.admin.last)) + '.' : 'No run yet.') + (late ? ' <b>More than 5 minutes ago: set up the cron URL.</b>' : '') + '</p></div>';
   }
 
   function draw() { drawShops(); drawPrices(); UI.ext.forEach(function (x) { if (x.draw) x.draw(); }); drawProducts(); drawLinker(); drawLog(); drawAdmin(); }

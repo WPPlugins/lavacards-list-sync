@@ -264,6 +264,9 @@ final class Lavacards_LS_Woo {
 		global $wpdb;
 		$names = $wpdb->get_col( $wpdb->prepare( "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s ORDER BY option_id ASC LIMIT 50", $wpdb->esc_like( self::Q ) . '%' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 		$sales = array();
+		if ( $names && ! did_action( 'woocommerce_after_register_post_type' ) ) {
+			return $sales;   // WooCommerce can't load orders yet: leave them queued for the next check
+		}
 		foreach ( $names as $name ) {
 			$order = wc_get_order( (int) substr( $name, strlen( self::Q ) ) );
 			delete_option( $name );   // counted (or gone): never again

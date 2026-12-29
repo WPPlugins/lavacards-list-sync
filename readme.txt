@@ -4,7 +4,7 @@ Tags: whatnot, woocommerce, inventory sync, stock sync, trading cards
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.6.1
+Stable tag: 0.6.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,10 @@ The plugin doesn't send anything to lava.cards. The links to lava.cards on the s
 4. The List & Sync box on a WooCommerce product page: stock in each shop, sales, hold-back and recent activity.
 
 == Changelog ==
+
+= 0.6.2 =
+* Fix: a WooCommerce sale picked up by the cron check URL could be missed until the next full check (up to 15 minutes). The check URL now runs after WooCommerce has loaded.
+* Clearer wording under the check URL.
 
 = 0.6.1 =
 * Loading your Whatnot listings to link them now happens in short steps, so the page never waits long on one request.
